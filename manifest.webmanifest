@@ -1,6 +1,6 @@
 {
-  "name": "UChicago free lunches",
-  "short_name": "Lunches",
+  "name": "UChicago events",
+  "short_name": "Events",
   "start_url": "4594ac0c164c0006843f.html",
   "scope": "./",
   "display": "standalone",
