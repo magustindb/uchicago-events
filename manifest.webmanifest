@@ -1,0 +1,13 @@
+{
+  "name": "UChicago free lunches",
+  "short_name": "Lunches",
+  "start_url": "4594ac0c164c0006843f.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1f3d2b",
+  "theme_color": "#1f3d2b",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
